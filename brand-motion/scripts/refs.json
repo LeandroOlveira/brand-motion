@@ -1,0 +1,236 @@
+{
+ "lemo": {
+  "repo": "lemomo-ai/lemo-opuscar",
+  "sha": "439b98af08b04400f8fd8a8dd19cd773c0c96532",
+  "license": "docs CC BY-NC 4.0 + permissão p/ seus filmes; código MIT",
+  "sparse": [
+   "/*.md",
+   "/styles/**/*.md",
+   "/core/"
+  ]
+ },
+ "huashu-motion": {
+  "repo": "alchaincyf/huashu-motion",
+  "sha": "f4f38bfe295a3f768753857be9236cc3277c7dad",
+  "license": "MIT (música: livre, ver music/LICENSE.md)",
+  "sparse": [
+   "/*.md",
+   "/LICENSE",
+   "/skills/",
+   "/cli/",
+   "/runtime/",
+   "/music/*.md",
+   "/music/*.json"
+  ]
+ },
+ "mg-styles": {
+  "repo": "Vincentwei1021/mg-styles-15",
+  "sha": "96dbd78980df351f416f2940513c3cb32dfff504",
+  "license": "MIT",
+  "sparse": [
+   "/*.md",
+   "/LICENSE",
+   "/prompts/",
+   "/harness/",
+   "/lib/"
+  ]
+ },
+ "hyperframes": {
+  "repo": "heygen-com/hyperframes",
+  "sha": "6aee7fec1652744b90d522576879c5528ea21eb4",
+  "license": "Apache-2.0",
+  "sparse": [
+   "/*.md",
+   "/LICENSE",
+   "/skills/",
+   "/docs/**/*.md",
+   "/docs/**/*.mdx"
+  ]
+ },
+ "onetake": {
+  "repo": "feitangyuan/onetake",
+  "sha": "10ca725efa17697e31fd48394df0921b18509d97",
+  "license": "PolyForm Noncommercial (NC)",
+  "sparse": [
+   "/*.md",
+   "/LICENSE",
+   "/references/",
+   "/lib/",
+   "/templates/",
+   "/scripts/",
+   "/looks/",
+   "/cases/**/*.md",
+   "/cases/**/*.html",
+   "/cases/**/*.js"
+  ]
+ },
+ "anything2explainer": {
+  "repo": "Vincentwei1021/anything2explainer",
+  "sha": "8a2bf43cf656ee26b6b5801325f568031524896c",
+  "license": "PolyForm Noncommercial (NC)",
+  "sparse": [
+   "/*.md",
+   "/LICENSE",
+   "/reference/",
+   "/template/"
+  ]
+ },
+ "anidoodle": {
+  "repo": "alexgreensh/anidoodle",
+  "sha": "4ae27d2c281fcfd01bce87ab13dc5ad4df81a795",
+  "license": "Apache-2.0",
+  "sparse": [
+   "/*.md",
+   "/LICENSE",
+   "/NOTICE",
+   "/skills/"
+  ]
+ },
+ "line-art": {
+  "repo": "JDhruv14/line-art-animation",
+  "sha": "f9be468823ce9efa763be038dca1a90077d2404e",
+  "license": "MIT",
+  "sparse": [
+   "/*.md",
+   "/LICENSE",
+   "/references/",
+   "/lib/",
+   "/scripts/",
+   "/examples/"
+  ]
+ },
+ "claude-animation": {
+  "repo": "JohnHeibel/ClaudeAnimationBase",
+  "sha": "0ac8bf2b31942376cb6b8c4074715595d512acd2",
+  "license": "MIT (Clawd é da Anthropic)"
+ },
+ "pdoom-cartoon": {
+  "repo": "JohnHeibel/PDoomVideo",
+  "sha": "fa546a38092e75f2b079e6a86d6abc54dd525d17",
+  "license": "sem licença: só estudo",
+  "sparse": [
+   "/*.md",
+   "/src/"
+  ]
+ },
+ "pdoom-video": {
+  "repo": "mexicat/pdoom-video",
+  "sha": "fa164b74fd0b26a99375715b619c55b4a0fb3d05",
+  "license": "código MIT; música e letra não",
+  "sparse": [
+   "/*.md",
+   "/LICENSE",
+   "/docs/",
+   "/analysis/",
+   "/app/src/"
+  ]
+ },
+ "awesome-opus": {
+  "repo": "yihui-dev/awesome-opus5-5-videos",
+  "sha": "92aee2f586ac0715cb3cbcb6384834f98a33383d",
+  "license": "MIT; prompts são dos autores"
+ },
+ "opus-prompts": {
+  "repo": "joeseesun/opus-video-prompts",
+  "sha": "7977c807781d4ba7c235247b8899a72575a30d00",
+  "license": "sem licença: só estudo"
+ },
+ "awesome-claude": {
+  "repo": "athemeroy/awesome-claude-5-5-videos",
+  "sha": "cf970396622ebe3e0338f5db5678c0614fc99a76",
+  "license": "CC BY 4.0",
+  "sparse": [
+   "/*.md",
+   "/LICENSE",
+   "/docs/*.md"
+  ]
+ },
+ "remotion-skills": {
+  "repo": "remotion-dev/skills",
+  "sha": "10b5cd071dbddba63e0cf14f651a0dea529eae53",
+  "license": "sem licença: consulta"
+ },
+ "remotion": {
+  "repo": "remotion-dev/remotion",
+  "sha": "ea1f5edfd1ed73817bf49fedf64eba0e7b9e8b40",
+  "license": "Remotion License",
+  "sparse": [
+   "/*.md",
+   "/packages/*/src/",
+   "/packages/docs/docs/"
+  ]
+ },
+ "three": {
+  "repo": "mrdoob/three.js",
+  "sha": "0e5031993fafa522200cfee7dc6a177009c96198",
+  "license": "MIT",
+  "sparse": [
+   "/*.md",
+   "/llms.txt",
+   "/LICENSE",
+   "/examples/*.html",
+   "/examples/jsm/",
+   "/manual/pages/",
+   "/docs/llms.txt"
+  ]
+ },
+ "blender-mcp": {
+  "repo": "ahujasid/mcp-for-blender",
+  "sha": "b66b87183782b2474d2ef74ab137420c4aadc4ed",
+  "license": "ver LICENSE (executa Python no Blender)",
+  "sparse": [
+   "/*.md",
+   "/LICENSE",
+   "/LICENSE-MIT"
+  ]
+ },
+ "ffmpeg": {
+  "repo": "FFmpeg/FFmpeg",
+  "sha": "58a29a16afdec9ac4d3ad4f35e3efc64029d6d6a",
+  "license": "LGPL/GPL",
+  "sparse": [
+   "/*.md",
+   "/doc/*.texi"
+  ]
+ },
+ "impeccable": {
+  "repo": "pbakaus/impeccable",
+  "sha": "e94539ca3ec46669e6aa97a955a09f9e7594c4ba",
+  "license": "Apache-2.0",
+  "sparse": [
+   "/*.md",
+   "/LICENSE",
+   "/.claude/skills/impeccable/"
+  ]
+ },
+ "hallmark": {
+  "repo": "Nutlope/hallmark",
+  "sha": "04977e15f3dfd6ee4b74c887dac3eb52665d6c92",
+  "license": "MIT",
+  "sparse": [
+   "/*.md",
+   "/LICENSE",
+   "/skills/"
+  ]
+ },
+ "taste": {
+  "repo": "Leonxlnx/taste-skill",
+  "sha": "952435f63acece7d2fcb4b4d3c1786c1c43603e0",
+  "license": "MIT",
+  "sparse": [
+   "/*.md",
+   "/LICENSE",
+   "/skills/"
+  ]
+ },
+ "cinetic": {
+  "repo": "Leonxlnx/cinetic",
+  "sha": "ba59853731b5c1a8053fcdc979120f62921ce040",
+  "license": "MIT",
+  "sparse": [
+   "/*.md",
+   "/LICENSE",
+   "/skills/cinetic-studio/"
+  ]
+ }
+}
