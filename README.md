@@ -1,8 +1,10 @@
 # brand-motion
 
-Skill para o Claude criar vídeos motion em código: anúncios, filmes de lançamento, demos de produto, explainers, reels, clipes musicais e desenho animado simples. O vídeo é feito em [Remotion](https://www.remotion.dev/) (React), e o áudio pode vir dos seus arquivos, de efeitos gerados localmente ou da ElevenLabs.
+Skill para agentes de IA criarem vídeos motion em código: anúncios, filmes de lançamento, demos de produto, explainers, reels, clipes musicais e desenho animado simples. O vídeo é feito em [Remotion](https://www.remotion.dev/) (React), e o áudio pode vir dos seus arquivos, de efeitos gerados localmente ou da ElevenLabs.
 
-A skill não é um gerador de vídeo. Ela dá ao Claude um método de direção: material real do produto, três direções visuais para você escolher, brief aprovado antes do código, build, áudio, revisão automática dos renders e entrega.
+Segue o formato aberto de Agent Skills (uma pasta com `SKILL.md`), então roda no Claude e em outros agentes que leem esse formato. Testada no Claude, no Muse e no Antigravity; no Codex deve funcionar pelo mesmo formato, mas ainda não foi testada.
+
+A skill não é um gerador de vídeo. Ela dá ao agente um método de direção: material real do produto, três direções visuais para você escolher, brief aprovado antes do código, build, áudio, revisão automática dos renders e entrega.
 
 ## O que ela faz
 
@@ -27,26 +29,35 @@ brand-motion/
 
 ## Instalação
 
-**Claude Code**
+Clone o repositório e copie a pasta `brand-motion/` (a que tem o `SKILL.md`) para a pasta de skills do seu agente:
 
 ```bash
 git clone https://github.com/LeandroOlveira/brand-motion.git
+```
+
+| Agente | Status | Onde colocar |
+|---|---|---|
+| Claude Code | testado | `~/.claude/skills/brand-motion/` |
+| Claude.ai / app do Claude | testado | compacte a pasta num `.zip` e envie na área de Skills das configurações |
+| Antigravity | testado | `~/.gemini/config/skills/brand-motion/` (ou `~/.agents/skills/brand-motion/`) |
+| Muse | testado | importe a pasta como skill pelo Muse |
+| Codex | não testado | `~/.agents/skills/brand-motion/` ou `.agents/skills/` dentro do projeto |
+
+Exemplo no Claude Code:
+
+```bash
 mkdir -p ~/.claude/skills
 cp -r brand-motion/brand-motion ~/.claude/skills/
 ```
 
-Depois é só pedir um vídeo ao Claude, ou chamar `/brand-motion`.
-
-**Claude.ai / app do Claude**
-
-Compacte a pasta `brand-motion/` (a que tem o `SKILL.md`) num `.zip` e envie na área de Skills das configurações do Claude.
+Depois é só pedir um vídeo ao agente. No Claude Code também dá para chamar `/brand-motion`.
 
 ## Requisitos
 
 - Node.js 18 ou mais novo (Remotion e os scripts). O ffmpeg vem com o Remotion.
 - Opcional: Python 3 com `opencv-python-headless` e `numpy` para o modo personagem (`rig.py`).
 - Opcional: Blender (`bpy`) para a cena de caderno.
-- Opcional: conector da ElevenLabs para narração e música. Cada geração gasta créditos da sua conta, e a skill pede confirmação antes.
+- Opcional: conector (MCP) da ElevenLabs para narração e música. Cada geração gasta créditos da sua conta, e a skill pede confirmação antes.
 
 A skill monta o workspace em `~/brand-motion/`, fora do seu projeto, e não altera o repositório de onde foi chamada.
 
@@ -57,7 +68,7 @@ Faz um vídeo de lançamento de 30 s para o meu app, formato 9:16 para reels.
 Usa as telas reais do projeto e a fonte da marca. Sem narração, só trilha e efeitos.
 ```
 
-O Claude vai ler o projeto, propor três direções, pedir sua escolha, escrever o brief e, depois do seu ok, construir e revisar o vídeo.
+O agente vai ler o projeto, propor três direções, pedir sua escolha, escrever o brief e, depois do seu ok, construir e revisar o vídeo.
 
 ## Licenças
 
